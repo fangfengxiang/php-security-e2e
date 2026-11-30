@@ -1,24 +1,24 @@
-[23-Nov-2026 11:56:28] NOTICE: [pool probe] 'user' directive is ignored when FPM is not running as root
-[23-Nov-2026 11:56:28] NOTICE: [pool probe] 'group' directive is ignored when FPM is not running as root
-[23-Nov-2026 11:56:28] NOTICE: [pool probe] 'user' directive is ignored when FPM is not running as root
-[23-Nov-2026 11:56:28] NOTICE: [pool probe] 'group' directive is ignored when FPM is not running as root
-[23-Nov-2026 11:56:28] NOTICE: fpm is running, pid 8
-[23-Nov-2026 11:56:28] NOTICE: ready to handle connections
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 9 said into stderr: "NOTICE: PHP message: PHP Fatal error:  benign lifecycle probe in /tmp/php70-fpm-786xabvf/probe.php on line 13"
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 9 said into stderr: "/tmp/php70-fpm-786xabvf/probe.php(13) : Fatal error - benign lifecycle probe"
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 9 said into stderr: "NOTICE: PHP message: PHP Deprecated:  Unknown: Use of iconv.input_encoding is deprecated in Unknown on line 0"
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 9 said into stderr: "Unknown(0) : Deprecated - Unknown: Use of iconv.input_encoding is deprecated"
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 9 said into stderr: ""
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 9 said into stderr: "Fatal error: Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in /tmp/php70-fpm-786xabvf/probe.php on line 21"
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 9 exited with code 1 after 0.061812 seconds from start
-[23-Nov-2026 11:56:28] NOTICE: [pool probe] child 10 started
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 10 said into stderr: ""
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 10 said into stderr: "Fatal error: Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:123 (tried to allocate 15000048 bytes) in /tmp/php70-fpm-786xabvf/probe.php on line 19"
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 10 exited with code 1 after 0.022069 seconds from start
-[23-Nov-2026 11:56:28] NOTICE: [pool probe] child 11 started
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 11 said into stderr: ""
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 11 said into stderr: "Fatal error: Allowed memory size of 16777216 bytes exhausted at /work/source/main/rfc1867.c:717 (tried to allocate 6296371 bytes) in Unknown on line 0"
-[23-Nov-2026 11:56:28] WARNING: [pool probe] child 11 exited with code 1 after 0.073569 seconds from start
-[23-Nov-2026 11:56:28] NOTICE: [pool probe] child 12 started
-[23-Nov-2026 11:56:28] NOTICE: Terminating ...
-[23-Nov-2026 11:56:28] NOTICE: exiting, bye-bye!
+[30-Nov-2026 13:05:59] NOTICE: [pool probe] 'user' directive is ignored when FPM is not running as root
+[30-Nov-2026 13:05:59] NOTICE: [pool probe] 'group' directive is ignored when FPM is not running as root
+[30-Nov-2026 13:05:59] NOTICE: [pool probe] 'user' directive is ignored when FPM is not running as root
+[30-Nov-2026 13:05:59] NOTICE: [pool probe] 'group' directive is ignored when FPM is not running as root
+[30-Nov-2026 13:05:59] NOTICE: fpm is running, pid 8
+[30-Nov-2026 13:05:59] NOTICE: ready to handle connections
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 9 said into stderr: "NOTICE: PHP message: PHP Fatal error:  benign lifecycle probe in /tmp/php70-fpm-_7v9yaya/probe.php on line 13"
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 9 said into stderr: "/tmp/php70-fpm-_7v9yaya/probe.php(13) : Fatal error - benign lifecycle probe"
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 9 said into stderr: "NOTICE: PHP message: PHP Deprecated:  Unknown: Use of iconv.input_encoding is deprecated in Unknown on line 0"
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 9 said into stderr: "Unknown(0) : Deprecated - Unknown: Use of iconv.input_encoding is deprecated"
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 9 said into stderr: ""
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 9 said into stderr: "Fatal error: Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in /tmp/php70-fpm-_7v9yaya/probe.php on line 21"
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 9 exited with code 1 after 0.064449 seconds from start
+[30-Nov-2026 13:05:59] NOTICE: [pool probe] child 10 started
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 10 said into stderr: ""
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 10 said into stderr: "Fatal error: Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:123 (tried to allocate 15000048 bytes) in /tmp/php70-fpm-_7v9yaya/probe.php on line 19"
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 10 exited with code 1 after 0.026445 seconds from start
+[30-Nov-2026 13:05:59] NOTICE: [pool probe] child 11 started
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 11 said into stderr: ""
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 11 said into stderr: "Fatal error: Allowed memory size of 16777216 bytes exhausted at /work/source/main/rfc1867.c:717 (tried to allocate 6296371 bytes) in Unknown on line 0"
+[30-Nov-2026 13:05:59] WARNING: [pool probe] child 11 exited with code 1 after 0.091083 seconds from start
+[30-Nov-2026 13:05:59] NOTICE: [pool probe] child 12 started
+[30-Nov-2026 13:05:59] NOTICE: Terminating ...
+[30-Nov-2026 13:05:59] NOTICE: exiting, bye-bye!

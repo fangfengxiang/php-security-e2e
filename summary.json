@@ -3,18 +3,18 @@
   "status": "PASS",
   "pass": true,
   "coverage_complete": false,
-  "generated_utc": "2026-11-23T11:59:28.485905+00:00",
+  "generated_utc": "2026-11-30T13:10:03.840014+00:00",
   "metadata": {
-    "run_id": "45168693937",
+    "run_id": "46423651936",
     "attempt": "1",
     "repository": "fangfengxiang/php-security-e2e",
     "harness_commit": "97f43c6c7f540454a4bc99dd03cd8cbd766b3757",
     "event": "schedule",
-    "runner_platform": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.39",
+    "runner_platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
     "source_pr": "https://github.com/fangfengxiang/php-src/pull/1",
     "source_commit": "449a3025bb84e9f9e4ca6ad704df1971ac3e9327"
   },
-  "reporter_platform": "Linux-7.0.0-1014-aws-x86_64-with-glibc2.39",
+  "reporter_platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
   "identities": {
     "source_commit": {
       "behavior": "449a3025bb84e9f9e4ca6ad704df1971ac3e9327",
@@ -25,8 +25,8 @@
       "instrumented": null
     },
     "image_id": {
-      "behavior": "sha256:a483e4d1accd0e6758302f7716f0a6692018e8c461ecd5266b98ed360b653cdd",
-      "instrumented": "sha256:a483e4d1accd0e6758302f7716f0a6692018e8c461ecd5266b98ed360b653cdd"
+      "behavior": "sha256:0f6a27c2cdbfc66d28a151993aadfa556dd253bd6349a5890af57ab4356508e5",
+      "instrumented": "sha256:0f6a27c2cdbfc66d28a151993aadfa556dd253bd6349a5890af57ab4356508e5"
     }
   },
   "cases": [
@@ -152,9 +152,9 @@
         "destructor_called": false,
         "master_alive": true,
         "response": {
-          "raw": "X-Powered-By: PHP/7.0.33\r\nContent-type: text/html; charset=UTF-8\r\n\r\n<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:139 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-f923oo77/probe.php</b> on line <b>21</b><br />\n",
-          "body": "<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:139 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-f923oo77/probe.php</b> on line <b>21</b><br />\n",
-          "stderr": "PHP message: PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:139 (tried to allocate 67108896 bytes) in /tmp/php70-fpm-f923oo77/probe.php on line 21\n",
+          "raw": "X-Powered-By: PHP/7.0.33\r\nContent-type: text/html; charset=UTF-8\r\n\r\n<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:139 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-m46ux3tx/probe.php</b> on line <b>21</b><br />\n",
+          "body": "<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:139 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-m46ux3tx/probe.php</b> on line <b>21</b><br />\n",
+          "stderr": "PHP message: PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:139 (tried to allocate 67108896 bytes) in /tmp/php70-fpm-m46ux3tx/probe.php on line 21\n",
           "ended": true
         },
         "pass": true
@@ -228,7 +228,7 @@
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "raw": {
         "check": "five consecutive normal requests use same worker",
-        "pid": 9,
+        "pid": 10,
         "pass": true
       }
     },
@@ -262,7 +262,7 @@
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "raw": {
         "check": "missing or zero Content-Length keeps FPM worker reusable",
-        "pid": 9,
+        "pid": 10,
         "pass": true
       }
     },
@@ -274,8 +274,8 @@
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "raw": {
         "check": "unknown multipart headers do not accumulate retained memory",
-        "before_pid": 9,
-        "after_pid": 10,
+        "before_pid": 10,
+        "after_pid": 11,
         "pass": true
       }
     },
@@ -301,7 +301,7 @@
         "check": "ordinary fatal cleanup and safe worker reuse",
         "shutdown_called": true,
         "destructor_called": false,
-        "pid": 10,
+        "pid": 11,
         "pass": true
       }
     },
@@ -313,7 +313,7 @@
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "raw": {
         "check": "early PHP_VALUE diagnostic after fatal and handlers",
-        "pid": 10,
+        "pid": 11,
         "pass": true
       }
     },
@@ -325,15 +325,15 @@
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "raw": {
         "check": "script memory_limit OOM matches expected lifecycle",
-        "before_pid": 10,
-        "after_pid": 10,
+        "before_pid": 11,
+        "after_pid": 11,
         "shutdown_called": true,
         "destructor_called": false,
         "master_alive": true,
         "response": {
-          "raw": "X-Powered-By: PHP/7.0.33\r\nContent-type: text/html; charset=UTF-8\r\n\r\n<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-huhigajn/probe.php</b> on line <b>21</b><br />\n",
-          "body": "<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-huhigajn/probe.php</b> on line <b>21</b><br />\n",
-          "stderr": "PHP message: PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in /tmp/php70-fpm-huhigajn/probe.php on line 21\n",
+          "raw": "X-Powered-By: PHP/7.0.33\r\nContent-type: text/html; charset=UTF-8\r\n\r\n<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-7sruk4ar/probe.php</b> on line <b>21</b><br />\n",
+          "body": "<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-7sruk4ar/probe.php</b> on line <b>21</b><br />\n",
+          "stderr": "PHP message: PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in /tmp/php70-fpm-7sruk4ar/probe.php on line 21\n",
           "ended": true
         },
         "pass": true
@@ -347,7 +347,7 @@
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "raw": {
         "check": "upload progress after script OOM has expected PID and state",
-        "pid": 10,
+        "pid": 11,
         "pass": true
       }
     },
@@ -359,8 +359,8 @@
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "raw": {
         "check": "Chain E session decode OOM risk-chain preconditions hold",
-        "producer_pid": 10,
-        "consumer_pid": 10,
+        "producer_pid": 11,
+        "consumer_pid": 11,
         "producer_oom": true,
         "worker_reused": true,
         "upload_progress_open": true,
@@ -383,8 +383,8 @@
           "ended": true
         },
         "master_alive": true,
-        "before_pid": 10,
-        "after_pid": 11,
+        "before_pid": 11,
+        "after_pid": 12,
         "pass": true
       }
     },
@@ -1119,9 +1119,9 @@
         "destructor_called": false,
         "master_alive": true,
         "response": {
-          "raw": "X-Powered-By: PHP/7.0.33\r\nContent-type: text/html; charset=UTF-8\r\n\r\n<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-w2tk02it/probe.php</b> on line <b>21</b><br />\n",
-          "body": "<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-w2tk02it/probe.php</b> on line <b>21</b><br />\n",
-          "stderr": "PHP message: PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in /tmp/php70-fpm-w2tk02it/probe.php on line 21\n",
+          "raw": "X-Powered-By: PHP/7.0.33\r\nContent-type: text/html; charset=UTF-8\r\n\r\n<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-0l7ze83j/probe.php</b> on line <b>21</b><br />\n",
+          "body": "<br />\n<b>Fatal error</b>:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in <b>/tmp/php70-fpm-0l7ze83j/probe.php</b> on line <b>21</b><br />\n",
+          "stderr": "PHP message: PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted at /work/source/Zend/zend_string.h:141 (tried to allocate 67108896 bytes) in /tmp/php70-fpm-0l7ze83j/probe.php on line 21\n",
           "ended": true
         },
         "pass": true
@@ -2809,8 +2809,8 @@
       "check": "unknown multipart headers do not accumulate retained memory",
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "values": {
-        "before_pid": 9,
-        "after_pid": 10
+        "before_pid": 10,
+        "after_pid": 11
       },
       "response_ended": null
     },
@@ -2845,8 +2845,8 @@
       "check": "script memory_limit OOM matches expected lifecycle",
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "values": {
-        "before_pid": 10,
-        "after_pid": 10,
+        "before_pid": 11,
+        "after_pid": 11,
         "shutdown_called": true,
         "destructor_called": false,
         "master_alive": true
@@ -2872,8 +2872,8 @@
       "check": "startup multipart OOM cannot reuse worker",
       "evidence": "/home/runner/work/_temp/php70-e2e/legacy/evidence/fpm.json",
       "values": {
-        "before_pid": 10,
-        "after_pid": 11,
+        "before_pid": 11,
+        "after_pid": 12,
         "master_alive": true
       },
       "response_ended": true
@@ -3984,39 +3984,39 @@
   ],
   "errors": [],
   "source_documents_sha256": {
-    "/home/runner/work/_temp/php70-e2e/summary.json": "a8646ea8dd53fc3a919e71d4a145b2f134653389597e071e2dda419e5ac212ef",
-    "/home/runner/work/_temp/php70-trace/summary.json": "bd9fa957ed2bd0824ed82498e1257ae1a6fc5efe9ac4047339e2f218d9c1b71f"
+    "/home/runner/work/_temp/php70-e2e/summary.json": "2a56460823a9f2e17427971f468a9f125929e7d957d148385c6660413359a468",
+    "/home/runner/work/_temp/php70-trace/summary.json": "800819d47573cabad4b0e6600978af2b79b4babb28f8a08e9aea1710aeb30ac9"
   },
   "harness_sha256": {
     "behavior": {
-      "instrument-session.py": "74e7ddf0641b64fedf8ad7562043e490f3d2763ecfb122cca7c58e44854ba219",
-      "native-invariants.py": "aac9457e5230204e44cddb1f41967db9fdc418dc33f938620a03b2e11ed22a91",
-      "build-probe.sh": "c035a045e62edc9480bdb8bbeaede3420bfea586f10bb7384f2b463405096f04",
-      "build.sh": "f9842078b16f3807f4ef22b0a39e94fb103fc2f5c3102d12cd361ed648fc90f6",
+      "cli-memory-pressure.py": "9f9877223a5753e1356e372c8ebec39e27f88e999f89074f6841a159459f1389",
       "docker-memory-invariants.py": "923a4dab9c18b314a476eae86249fdd807dcc2f435649eaa31cda794b2e8b884",
       "fpm-invariants.py": "a9305223fbc619d0ef94d044b9a1ebdbd706b8d4d2cc81d75e7a14c8faf25291",
-      "trace-invariants.py": "ce18b89d56e21ffd642c3a4bf364358a3ae45aca1326dd798681e55d9bca1db8",
-      "fpm-memory-pressure.py": "c2f22ed412bb7746a81c7633054b68746e648d74f8e312995eda634e47f50dfb",
-      "platform.sh": "ec8f3ad9836642f5840e3f4407953ab3d76361d72cd9e72153b8d3c358b77ec9",
-      "cli-memory-pressure.py": "9f9877223a5753e1356e372c8ebec39e27f88e999f89074f6841a159459f1389",
       "Dockerfile": "bb17ab6c1a92091aa976b381383977ca8deaaf498b7e540fa15d9f6522d18813",
-      "__pycache__/cli-memory-pressure.cpython-312.pyc": "00e4321bd6c6fe8a982b5ca8469d2fce93b389b132b4b7f45688360fbc3e5492",
+      "build-probe.sh": "c035a045e62edc9480bdb8bbeaede3420bfea586f10bb7384f2b463405096f04",
+      "platform.sh": "ec8f3ad9836642f5840e3f4407953ab3d76361d72cd9e72153b8d3c358b77ec9",
+      "trace-invariants.py": "ce18b89d56e21ffd642c3a4bf364358a3ae45aca1326dd798681e55d9bca1db8",
+      "instrument-session.py": "74e7ddf0641b64fedf8ad7562043e490f3d2763ecfb122cca7c58e44854ba219",
+      "fpm-memory-pressure.py": "c2f22ed412bb7746a81c7633054b68746e648d74f8e312995eda634e47f50dfb",
+      "build.sh": "f9842078b16f3807f4ef22b0a39e94fb103fc2f5c3102d12cd361ed648fc90f6",
+      "native-invariants.py": "aac9457e5230204e44cddb1f41967db9fdc418dc33f938620a03b2e11ed22a91",
+      "__pycache__/cli-memory-pressure.cpython-312.pyc": "7832613efe6c20176578f3e80d2befd3b09ee5e4b70cbfb25207843bc20e67a0",
       "probe-extension/security_probe.c": "dae3fe162ac51a837e3d54ad4ce846a0ebfe2bc68d01202bb5efff5af4775357",
       "probe-extension/config.m4": "07c007562acd10cfd78e1c0ae73f462d9422bf50b0693213ec4e5c6385fddbae"
     },
     "instrumented": {
-      "instrument-session.py": "74e7ddf0641b64fedf8ad7562043e490f3d2763ecfb122cca7c58e44854ba219",
-      "native-invariants.py": "aac9457e5230204e44cddb1f41967db9fdc418dc33f938620a03b2e11ed22a91",
-      "build-probe.sh": "c035a045e62edc9480bdb8bbeaede3420bfea586f10bb7384f2b463405096f04",
-      "build.sh": "0c4e94f3afe722156af95b238304cafd94274e366c551dd7fd08146c3e906463",
+      "cli-memory-pressure.py": "9f9877223a5753e1356e372c8ebec39e27f88e999f89074f6841a159459f1389",
       "docker-memory-invariants.py": "923a4dab9c18b314a476eae86249fdd807dcc2f435649eaa31cda794b2e8b884",
       "fpm-invariants.py": "a9305223fbc619d0ef94d044b9a1ebdbd706b8d4d2cc81d75e7a14c8faf25291",
-      "trace-invariants.py": "ce18b89d56e21ffd642c3a4bf364358a3ae45aca1326dd798681e55d9bca1db8",
-      "fpm-memory-pressure.py": "c2f22ed412bb7746a81c7633054b68746e648d74f8e312995eda634e47f50dfb",
-      "platform.sh": "ec8f3ad9836642f5840e3f4407953ab3d76361d72cd9e72153b8d3c358b77ec9",
-      "cli-memory-pressure.py": "9f9877223a5753e1356e372c8ebec39e27f88e999f89074f6841a159459f1389",
       "Dockerfile": "bb17ab6c1a92091aa976b381383977ca8deaaf498b7e540fa15d9f6522d18813",
-      "__pycache__/cli-memory-pressure.cpython-312.pyc": "00e4321bd6c6fe8a982b5ca8469d2fce93b389b132b4b7f45688360fbc3e5492",
+      "build-probe.sh": "c035a045e62edc9480bdb8bbeaede3420bfea586f10bb7384f2b463405096f04",
+      "platform.sh": "ec8f3ad9836642f5840e3f4407953ab3d76361d72cd9e72153b8d3c358b77ec9",
+      "trace-invariants.py": "ce18b89d56e21ffd642c3a4bf364358a3ae45aca1326dd798681e55d9bca1db8",
+      "instrument-session.py": "74e7ddf0641b64fedf8ad7562043e490f3d2763ecfb122cca7c58e44854ba219",
+      "fpm-memory-pressure.py": "c2f22ed412bb7746a81c7633054b68746e648d74f8e312995eda634e47f50dfb",
+      "build.sh": "0c4e94f3afe722156af95b238304cafd94274e366c551dd7fd08146c3e906463",
+      "native-invariants.py": "aac9457e5230204e44cddb1f41967db9fdc418dc33f938620a03b2e11ed22a91",
+      "__pycache__/cli-memory-pressure.cpython-312.pyc": "7832613efe6c20176578f3e80d2befd3b09ee5e4b70cbfb25207843bc20e67a0",
       "probe-extension/security_probe.c": "dae3fe162ac51a837e3d54ad4ce846a0ebfe2bc68d01202bb5efff5af4775357",
       "probe-extension/config.m4": "07c007562acd10cfd78e1c0ae73f462d9422bf50b0693213ec4e5c6385fddbae"
     }

@@ -1,5 +1,5 @@
-Mon Nov 23 11:54:57 UTC 2026
-Linux 60f855ecab4a 7.0.0-1014-aws #14~24.04.1-Ubuntu SMP PREEMPT Fri Sep 18 21:24:59 UTC 2026 x86_64 GNU/Linux
+Mon Nov 30 13:03:57 UTC 2026
+Linux 172906ccd85a 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:36:36 UTC 2026 x86_64 GNU/Linux
 PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
 NAME="Debian GNU/Linux"
 VERSION_ID="12"
@@ -176,7 +176,7 @@ libxml2:amd64	2.9.14+dfsg-1.3~deb12u6
 libxml2-dev:amd64	2.9.14+dfsg-1.3~deb12u6
 libxxhash0:amd64	0.8.1-1
 libzstd1:amd64	1.5.4+dfsg2-5
-linux-libc-dev:amd64	6.1.192-2
+linux-libc-dev:amd64	6.1.192-3
 login	1:4.13+dfsg1-1+deb12u2
 logsave	1.47.0-2+b2
 m4	1.4.19-3
@@ -188,7 +188,7 @@ ncurses-base	6.4-4
 ncurses-bin	6.4-4
 openssl	3.0.22-1~deb12u2
 passwd	1:4.13+dfsg1-1+deb12u2
-patch	2.7.6-7
+patch	2.7.6-7+deb12u1
 perl	5.36.0-7+deb12u4
 perl-base	5.36.0-7+deb12u4
 perl-modules-5.36	5.36.0-7+deb12u4
@@ -207,5 +207,5 @@ usr-is-merged	37~deb12u1
 util-linux	2.38.1-5+deb12u3
 util-linux-extra	2.38.1-5+deb12u3
 xz-utils	5.4.1-1+deb12u2
-zlib1g:amd64	1:1.2.13.dfsg-1
-zlib1g-dev:amd64	1:1.2.13.dfsg-1
+zlib1g:amd64	1:1.2.13.dfsg-1+deb12u1
+zlib1g-dev:amd64	1:1.2.13.dfsg-1+deb12u1
